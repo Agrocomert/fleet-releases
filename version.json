@@ -1,5 +1,5 @@
 {
-  "version": "2.14.3",
-  "downloadUrl": "https://github.com/Agrocomert/fleet-releases/releases/download/v2.14.3/IT-Fleet-Management-Setup-2.14.3.exe",
-  "releaseNotes": "Rol nou „Suport IT\" (⚙️ Setări → Utilizatori): contul vede doar tabul 🎫 Solicitări, fără căutare globală, scanner și statistici. Se folosește doar în aplicația desktop; prin accesul din rețea contul e refuzat."
+  "version": "2.15.0",
+  "downloadUrl": "https://github.com/Agrocomert/fleet-releases/releases/download/v2.15.0/IT-Management-Setup-2.15.0.exe",
+  "releaseNotes": "IT Management 2.15.0\n- Aplicația se numește acum „IT Management”. Datele, licența și parolele rămân aceleași, iar scurtăturile se redenumesc singure la update.\n- Cereri din formularul Microsoft Forms: în Solicitări → 📝 Formular Forms alegi Excelul formularului (sincronizat prin OneDrive); cererile noi apar singure în Solicitări, cu domeniu, prioritate și solicitant.\n- Fișa de trasabilitate (🕘) arată și factura echipamentului.\n- 🩺 Verificare integritate: lista de corectat din inventar (fără serie, serie dublă, fără nr. de inventar, dată de achiziție suspectă), cu export Excel.\n- Reparat: restaurarea unui backup pierdea solicitările."
 }
